@@ -14,14 +14,14 @@ API testleri taklit yanıt kullanır; gerçek ağ erişimi kanıtı değildir. G
 
 Python ve notebook kod hücrelerinin sözdizimi kontrol edilir. Notebook Google çağrıları kapalı olarak çalıştırılır; biçimi nbformat ile doğrulanır. Teslim ZIP'i açılabilirlik ve dosya listesi bakımından kontrol edilir. Kaynaklar gerçek Google anahtarı içermez; `.cache_google/` ve `__pycache__/` ZIP'e dahil edilmez.
 
-## Gerçek çalıştırmada tamamlanacaklar
+## Google Demo akışı ve mevcut sonuç
 
 1. Aynı Maps Demo Key'i Streamlit'in sol tarafındaki gizli girişe yazmak.
 2. 15 mekânın gerçek Google eşleşmelerini kontrol etmek ve 210 yol çağrısını tamamlamak.
 3. ACO'yu çalıştırıp mesafe, rota sırası, yakınsama ve günlük süreyi incelemek.
 4. Gerçek Google haritasını göstermek; notebook'u kendi anahtarıyla çalıştırmak.
-5. Kaynakları anahtarsız GitHub'a yüklemek ve repo bağlantısını doğrulamak.
+5. Kaynaklar ve notebook: https://github.com/AlevBeril/aco_yol_optimizasyonu
 
-Kullanıcının gerçek anahtarıyla canlı istek gönderilmedi. Günlük demo kotasının tüm matrise yetmesi garanti değildir. Kota 24 saatlik önbellek süresi içinde tamamlamaya izin vermiyorsa uygun Google erişimi gerekir. Bu paket tamamlanmış bir gerçek veri deneyi veya yapılmış bir GitHub teslimi olarak sunulmamalıdır.
+Kullanıcının gerçek anahtarıyla 15 Places eşleşmesi ve 109 yol yanıtı alındı; Google yol çağrıları 429 kota sınırında durdu. Günlük demo kotasının tüm matrise yetmesi garanti değildir. Kota 24 saatlik önbellek süresi içinde tamamlamaya izin vermiyorsa uygun Google erişimi gerekir. Kaydedilmiş tam çalışma OSRM yol matrisiyle üretilmiştir; sonuçlar ALTERNATIF_DOGRULAMA.md dosyasında açıklanır.
 
-Sıfır mesafeli kenarlar, toplamı sıfır olan tur ve sıfır değerleri çıkarılmış Proto3 yol yanıtları için iki ek regresyon testi geçti. Canlı çalıştırmada 15 Places eşleşmesi ve 32 başarılı rota bulunduğu kullanıcı önbelleğinden doğrulandı; kalan yolların gerçek yanıtları henüz incelenmedi.
+Sıfır mesafeli kenarlar, toplamı sıfır olan tur ve sıfır değerleri çıkarılmış Proto3 yol yanıtları için iki ek regresyon testi geçti. Canlı çalıştırmada 15 Places eşleşmesi ve 32 başarılı rota bulunduğu kullanıcı önbelleğinden doğrulandı; Google çağrıları daha sonra 109/210 yol düzeyinde kota sınırına ulaştı.

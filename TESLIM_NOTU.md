@@ -1,4 +1,4 @@
-# Senaryo 6 — gerçek veriyle alternatif çalışma sonucu
+# Senaryo 6 — rota optimizasyonu sonuçları
 
 Alev Beril Çetin — 2412721006
 
@@ -26,13 +26,13 @@ OSRM tablosu en hızlı sürüş yollarının uzunluklarını verir. ACO bu sabi
 
 Ayasofya-i Kebir Cami-i Şerifi → Aya İrini → Topkapı Sarayı Müzesi → Küçük Ayasofya Camii ve Kültür Merkezi → Sokullu Mehmet Paşa Camii → Theodosius Dikilitaşı → Türk ve İslam Eserleri Müzesi → Sultanahmet Camii → Kapalı Çarşı → Bayezid Camii → Süleymaniye Camii → Yeni Camii → Çemberlitaş Sütunu → Yerebatan Sarnıcı → İstanbul Arkeoloji Müzeleri → Ayasofya-i Kebir Cami-i Şerifi
 
-## Hemen açma
+## Uygulamayı kullanma
 
 Uygulamada **Hazır OSRM sonucunu aç** düğmesine basın. Kaydedilmiş gerçek veri, sonuç, grafik ve harita anahtar veya yeni rota isteği olmadan yüklenir. Harita altlıklarını yüklemek internet gerektirir. ACO parametreleri değiştirilebilir; yeni rota sırasının geometrisini çizmek OSRM servisine yeni istekler yapar.
 
-## Teslimden önce
+## Proje deposu
 
-Notebook'u açın, kaynak ayrımını okuyun, kendi yorumlarınızı ekleyin ve kodu açıklayabildiğinizden emin olun. GitHub'da `AlevBeril/aco_yol_optimizasyonu` deposunu oluşturup kaynakları yükleyin. Gerçek anahtarları, `.venv/` ve `.cache_google/` klasörlerini yüklemeyin. Notebook'un ilk hücresindeki repo adresini doğrulayın. GitHub yüklemesi henüz yapılmamıştır.
+Kaynak kodlar, notebook ve veri dosyaları [GitHub deposunda](https://github.com/AlevBeril/aco_yol_optimizasyonu) yer alır. Gerçek anahtarlar, `.venv/` ve `.cache_google/` klasörleri depoya dahil edilmez.
 
 ## Kaynaklar
 

@@ -41,4 +41,4 @@ Kendi anahtarlarınızla uygulamayı açın, her Google eşleşmesini kontrol ed
 
 ## Demo anahtarı neden kullanılıyor?
 
-Demo anahtarı computeRouteMatrix desteklemediği için mesafeler computeRoutes ile tek tek alınır. ACO hâlâ 15 ayrı mekânın gerçek Google yol mesafeleri üzerinde çalışır. Kota aşılmaz; eksik matrisle sonuç üretilmez. Tamamlanan yanıtlar 24 saatlik önbellekle yeniden kullanılabilir. Harita aynı geometrileri kullanır; ek Routes isteği gerektirmez.
+Demo anahtarı computeRouteMatrix desteklemediği için mesafeler computeRoutes ile tek tek alınır. Google modu 15 ayrı mekân için Google yol verisi kullanır. Kaydedilmiş sonuç ise kota nedeniyle tam OSRM yol matrisiyle hesaplanmıştır. Kota aşılmaz; eksik matrisle sonuç üretilmez. Tamamlanan yanıtlar 24 saatlik önbellekle yeniden kullanılabilir. Harita aynı geometrileri kullanır; ek Routes isteği gerektirmez.

@@ -13,4 +13,4 @@
 
 Google yol mesafeleri şartı bu alternatifte karşılanmaz. Koordinatlar Google Places, mesafeler ve geometriler OSRM/OpenStreetMap kaynağıdır. Aynı matriste sağlayıcılar karıştırılmamıştır. Google modunun 109/210'da kota hatası verdiği gözlendi; bu alternatif o kalan yolları Google'dan almış gibi sunmaz.
 
-Tarayıcıda harita altlıklarının canlı yüklenmesi ayrıca kullanıcının ağ erişimine bağlıdır. GitHub deposunun oluşturulması, dosyaların yüklenmesi, bağlantının doğrulanması ve ders sistemine gönderilmesi henüz yapılmamıştır.
+Harita kullanıcı tarayıcısında görüntülenmiştir. Proje kaynakları ve notebook [GitHub deposuna](https://github.com/AlevBeril/aco_yol_optimizasyonu) yüklenmiştir. Harita altlıkları internet bağlantısı gerektirir.
