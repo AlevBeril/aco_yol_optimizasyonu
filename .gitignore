@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.secrets.toml
+secrets.toml
+figure/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+sonuclar.json
+rota.csv
+data/raw/
+
+.cache_google/

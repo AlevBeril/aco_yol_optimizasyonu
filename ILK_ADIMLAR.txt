@@ -1,0 +1,13 @@
+ACİL TESLİM ALTERNATİFİ
+
+1. Açık uygulamada F5 tuşuna bas.
+2. Üstteki "Hazır OSRM sonucunu aç" düğmesine bas.
+3. Gerçek sonuç, grafik ve haritayı incele. Google anahtarı gerekmez.
+4. Notebook'u aç. TESLIM_NOTU.md dosyasındaki kaynak açıklamasını oku.
+5. Kaynakları GitHub'a yükle; anahtar, .venv ve .cache_google klasörlerini yükleme.
+
+ÖNEMLİ: Koordinatlar Google Places'ten, bütün yol mesafeleri OSRM/OpenStreetMap'tendir.
+Bu alternatif ödevdeki Google yol mesafesi şartını tam karşılamaz.
+
+Uygulama kapalıysa proje klasöründe PowerShell aç:
+.\.venv\Scripts\python.exe -m streamlit run app.py
